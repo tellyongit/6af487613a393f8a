@@ -1,0 +1,8 @@
+Video URL:
+https://tellyongit.github.io/player/?list=https://raw.githubusercontent.com/tellyongit/6af487613a393f8a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tellyongit.github.io/player/?list=https://raw.githubusercontent.com/tellyongit/6af487613a393f8a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Mkx5xs5V/S14-EP34-thumbnail.jpg
